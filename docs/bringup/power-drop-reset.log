@@ -1,0 +1,263 @@
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x1 (POWERON),boot:0x28 (SPI_FAST_FLASH_BOOT)
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x14f0
+load:0x403c8700,len:0xde4
+load:0x403cb700,len:0x2f58
+entry 0x403c88fc
+I (24) boot: ESP-IDF 6.1.0 2nd stage bootloader
+I (25) boot: compile time Dec 10 2026 01:39:09
+I (25) boot: Multicore bootloader
+I (25) boot: chip revision: v0.2
+I (28) boot: efuse block revision: v1.4
+I (31) boot.esp32s3: Boot SPI Speed : 80MHz
+I (35) boot.esp32s3: SPI Mode       : DIO
+I (39) boot.esp32s3: SPI Flash Size : 16MB
+I (43) boot: Enabling RNG early entropy source...
+I (47) boot: Partition Table:
+I (50) boot: ## Label            Usage          Type ST Offset   Length
+I (56) boot:  0 nvs              WiFi data        01 02 00009000 00006000
+I (63) boot:  1 phy_init         RF data          01 01 0000f000 00001000
+I (69) boot:  2 factory          factory app      00 00 00010000 00400000
+I (76) boot:  3 storage          Unknown data     01 82 00410000 00bf0000
+I (82) boot: End of partition table
+I (86) esp_image: segment 0: paddr=00010020 vaddr=3c0e0020 size=31984h (203140) map
+I (130) esp_image: segment 1: paddr=000419ac vaddr=3fc9c900 size=059fch ( 23036) load
+I (135) esp_image: segment 2: paddr=000473b0 vaddr=40374000 size=08c68h ( 35944) load
+I (144) esp_image: segment 3: paddr=00050020 vaddr=42000020 size=d6b40h (879424) map
+I (305) esp_image: segment 4: paddr=00126b68 vaddr=4037cc68 size=0fb9ch ( 64412) load
+I (319) esp_image: segment 5: paddr=0013670c vaddr=50000000 size=00024h (    36) load
+I (330) boot: Loaded app from partition at offset 0x10000
+I (330) boot: Disabling RNG early entropy source...
+I (341) octal_psram: vendor id    : 0x0d (AP)
+I (341) octal_psram: dev id       : 0x02 (generation 3)
+I (341) octal_psram: density      : 0x03 (64 Mbit)
+I (343) octal_psram: good-die     : 0x01 (Pass)
+I (347) octal_psram: Latency      : 0x01 (Fixed)
+I (352) octal_psram: VCC          : 0x01 (3V)
+I (356) octal_psram: SRF          : 0x01 (Fast Refresh)
+I (361) octal_psram: BurstType    : 0x01 (Hybrid Wrap)
+I (365) octal_psram: BurstLen     : 0x01 (32 Byte)
+I (370) octal_psram: Readlatency  : 0x02 (10 cycles@Fixed)
+I (375) octal_psram: DriveStrength: 0x00 (1/1)
+I (379) MSPI Timing: Enter psram timing tuning
+I (384) esp_psram: Found 8MB PSRAM device
+I (387) esp_psram: Speed: 80MHz
+I (390) cpu_start: Multicore app
+I (826) esp_psram: SPI SRAM memory test OK
+I (834) cpu_start: GPIO 44 and 43 are used as console UART I/O pins
+I (835) cpu_start: Pro cpu start user code
+I (835) cpu_start: cpu freq: 160000000 Hz
+I (837) app_init: Application information:
+I (840) app_init: Project name:     spooder_hiwonder_usb_host
+I (846) app_init: App version:      1
+I (849) app_init: Compile time:     Dec 10 2026 01:36:46
+I (854) app_init: ELF file SHA256:  07f6483c1...
+I (859) app_init: ESP-IDF:          6.1.0
+I (862) efuse_init: Min chip rev:     v0.0
+I (866) efuse_init: Max chip rev:     v0.99 
+I (870) efuse_init: Chip rev:         v0.2
+I (874) heap_init: Initializing. RAM available for dynamic allocation:
+I (880) heap_init: At 3FCA8290 len 00041480 (261 KiB): RAM
+I (885) heap_init: At 3FCE9710 len 00005724 (21 KiB): RAM
+I (891) heap_init: At 3FCF0000 len 00008000 (32 KiB): DRAM
+I (896) heap_init: At 600FE000 len 00001FE8 (7 KiB): RTCRAM
+I (901) esp_psram: Adding pool of 8192K of PSRAM memory to heap allocator
+I (909) spi_flash: detected chip: generic
+I (911) spi_flash: flash io: dio
+I (916) sleep_gpio: Configure to isolate all GPIO pins in sleep state
+I (921) sleep_gpio: Enable automatic switching of GPIO sleep configuration
+I (928) main_task: Started on CPU0
+I (948) esp_psram: Reserving pool of 32K of internal memory for DMA/internal allocations
+I (948) main_task: Calling app_main()
+W (948) spooder: RESET_REASON=1 (brownout=0 watchdog=0 panic=0 software=0)
+I (998) spooder: Stored Pixel calibration loaded
+I (1028) spooder: HOST=ready USB=none V=0.00|I=0.00|SERVO=0|TORQUE=0|WALK=0|FAULT=0|MSG=Pixel calibration loaded; sitting pose staged
+I (1028) pp: pp rom version: e7ae62f
+I (1028) net80211: net80211 rom version: e7ae62f
+I (1048) wifi:wifi driver task: 3fcc12c4, prio:23, stack:6656, core=0
+I (1048) wifi:wifi firmware version: e12a754
+I (1048) wifi:wifi certification version: v7.0
+I (1048) wifi:config NVS flash: enabled
+I (1048) wifi:config nano formatting: disabled
+I (1058) wifi:Init data frame dynamic rx buffer num: 32
+I (1058) wifi:Init static rx mgmt buffer num: 5
+I (1068) wifi:Init management short buffer num: 32
+I (1068) wifi:Init dynamic tx buffer num: 32
+I (1078) wifi:Init static tx FG buffer num: 2
+I (1078) wifi:Init static rx buffer size: 1600
+I (1078) wifi:Init static rx buffer num: 10
+I (1088) wifi:Init dynamic rx buffer num: 32
+I (1088) wifi_init: rx ba win: 6
+I (1098) wifi_init: accept mbox: 6
+I (1098) wifi_init: tcpip mbox: 32
+I (1098) wifi_init: udp mbox: 6
+I (1098) wifi_init: tcp mbox: 6
+I (1108) wifi_init: tcp tx win: 5760
+I (1108) wifi_init: tcp rx win: 5760
+I (1108) wifi_init: tcp mss: 1440
+I (1118) wifi_init: WiFi IRAM OP enabled
+I (1118) wifi_init: WiFi RX IRAM OP enabled
+I (1128) phy_init: phy_version 712,87e8c20e,Apr 13 2026,18:51:10
+I (1138) xl9555: XL9555 init done.
+I (1168) wifi:mode : softAP (44:bd:8d:f8:68:6d)
+I (1168) wifi:Total power save buffer number: 16
+I (1178) wifi:Init max length of beacon: 752/752
+I (1178) wifi:Init max length of beacon: 752/752
+I (1178) spooder_net: Wi-Fi AP 'Spooder' ready at 192.168.4.1
+I (1178) esp_netif_lwip: DHCP server started on interface WIFI_AP_DEF with IP: 192.168.4.1
+I (1188) spooder_net: Chica TCP control listening on 192.168.4.1:18711
+I (1198) spooder_web: Dashboard ready at http://192.168.4.1/
+I (1198) spooder: Waiting for Servo 2040; torque defaults OFF
+I (1348) lcd_st7789: LCD initialized with correct parameters.
+I (1348) ft6206: I2C1 bus not initialized, initializing...
+I (1438) spooder: USB device VID=0x2E8A PID=0x000A
+I (1438) spooder: Servo 2040 CDC interface opened
+I (1468) ft6206: Found FT62xx chip, ID: 0x11
+I (1468) spooder_display: Portrait Android-style display initialized; touch=ESP_OK
+W (2328) wifi:no need to send deauth when softap is sending deauth
+I (3028) spooder: HOST=ready USB=seen V=0.61|I=0.00|SERVO=1|TORQUE=0|WALK=0|FAULT=0|MSG=Servo 2040 connected; torque remains disabled
+I (3068) wifi:station: 6e:69:99:e3:aa:48 join, AID=1, bgn, 40U
+I (3148) wifi:<ba-add>idx:2 (ifx:1, 6e:69:99:e3:aa:48), tid:0, ssn:0, winSize:64
+I (5028) spooder: HOST=ready USB=seen V=0.52|I=0.00|SERVO=1|TORQUE=0|WALK=0|FAULT=0|MSG=Servo 2040 connected; torque remains disabled
+I (7028) spooder: HOST=ready USB=seen V=0.45|I=0.00|SERVO=1|TORQUE=1|WALK=0|FAULT=0|MSG=Torque enable requested with sitting pose
+ýESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x1 (POWERON),boot:0x28 (SPI_FAST_FLASH_BOOT)
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x14f0
+load:0x403c8700,len:0xde4
+load:0x403cb700,len:0x2f58
+entry 0x403c88fc
+I (24) boot: ESP-IDF 6.1.0 2nd stage bootloader
+I (25) boot: compile time Dec 10 2026 01:39:09
+I (25) boot: Multicore bootloader
+I (25) boot: chip revision: v0.2
+I (28) boot: efuse block revision: v1.4
+I (31) boot.esp32s3: Boot SPI Speed : 80MHz
+I (35) boot.esp32s3: SPI Mode       : DIO
+I (39) boot.esp32s3: SPI Flash Size : 16MB
+I (43) boot: Enabling RNG early entropy source...
+I (47) boot: Partition Table:
+I (50) boot: ## Label            Usage          Type ST Offset   Length
+I (56) boot:  0 nvs              WiFi data        01 02 00009000 00006000
+I (63) boot:  1 phy_init         RF data          01 01 0000f000 00001000
+I (69) boot:  2 factory          factory app      00 00 00010000 00400000
+I (76) boot:  3 storage          Unknown data     01 82 00410000 00bf0000
+I (82) boot: End of partition table
+I (86) esp_image: segment 0: paddr=00010020 vaddr=3c0e0020 size=31984h (203140) map
+I (130) esp_image: segment 1: paddr=000419ac vaddr=3fc9c900 size=059fch ( 23036) load
+I (135) esp_image: segment 2: paddr=000473b0 vaddr=40374000 size=08c68h ( 35944) load
+I (144) esp_image: segment 3: paddr=00050020 vaddr=42000020 size=d6b40h (879424) map
+I (305) esp_image: segment 4: paddr=00126b68 vaddr=4037cc68 size=0fb9ch ( 64412) load
+I (319) esp_image: segment 5: paddr=0013670c vaddr=50000000 size=00024h (    36) load
+I (330) boot: Loaded app from partition at offset 0x10000
+I (330) boot: Disabling RNG early entropy source...
+I (341) octal_psram: vendor id    : 0x0d (AP)
+I (341) octal_psram: dev id       : 0x02 (generation 3)
+I (341) octal_psram: density      : 0x03 (64 Mbit)
+I (343) octal_psram: good-die     : 0x01 (Pass)
+I (347) octal_psram: Latency      : 0x01 (Fixed)
+I (352) octal_psram: VCC          : 0x01 (3V)
+I (356) octal_psram: SRF          : 0x01 (Fast Refresh)
+I (361) octal_psram: BurstType    : 0x01 (Hybrid Wrap)
+I (365) octal_psram: BurstLen     : 0x01 (32 Byte)
+I (370) octal_psram: Readlatency  : 0x02 (10 cycles@Fixed)
+I (375) octal_psram: DriveStrength: 0x00 (1/1)
+I (379) MSPI Timing: Enter psram timing tuning
+I (384) esp_psram: Found 8MB PSRAM device
+I (387) esp_psram: Speed: 80MHz
+I (390) cpu_start: Multicore app
+I (826) esp_psram: SPI SRAM memory test OK
+I (834) cpu_start: GPIO 44 and 43 are used as console UART I/O pins
+I (835) cpu_start: Pro cpu start user code
+I (835) cpu_start: cpu freq: 160000000 Hz
+I (837) app_init: Application information:
+I (840) app_init: Project name:     spooder_hiwonder_usb_host
+I (846) app_init: App version:      1
+I (849) app_init: Compile time:     Dec 10 2026 01:36:46
+I (854) app_init: ELF file SHA256:  07f6483c1...
+I (859) app_init: ESP-IDF:          6.1.0
+I (862) efuse_init: Min chip rev:     v0.0
+I (866) efuse_init: Max chip rev:     v0.99 
+I (870) efuse_init: Chip rev:         v0.2
+I (874) heap_init: Initializing. RAM available for dynamic allocation:
+I (880) heap_init: At 3FCA8290 len 00041480 (261 KiB): RAM
+I (885) heap_init: At 3FCE9710 len 00005724 (21 KiB): RAM
+I (891) heap_init: At 3FCF0000 len 00008000 (32 KiB): DRAM
+I (896) heap_init: At 600FE000 len 00001FE8 (7 KiB): RTCRAM
+I (901) esp_psram: Adding pool of 8192K of PSRAM memory to heap allocator
+I (909) spi_flash: detected chip: generic
+I (911) spi_flash: flash io: dio
+I (916) sleep_gpio: Configure to isolate all GPIO pins in sleep state
+I (921) sleep_gpio: Enable automatic switching of GPIO sleep configuration
+I (928) main_task: Started on CPU0
+I (948) esp_psram: Reserving pool of 32K of internal memory for DMA/internal allocations
+I (948) main_task: Calling app_main()
+W (948) spooder: RESET_REASON=1 (brownout=0 watchdog=0 panic=0 software=0)
+I (998) spooder: Stored Pixel calibration loaded
+I (1028) spooder: HOST=ready USB=none V=0.00|I=0.00|SERVO=0|TORQUE=0|WALK=0|FAULT=0|MSG=Pixel calibration loaded; sitting pose staged
+I (1028) pp: pp rom version: e7ae62f
+I (1028) net80211: net80211 rom version: e7ae62f
+I (1048) wifi:wifi driver task: 3fcc12c4, prio:23, stack:6656, core=0
+I (1048) wifi:wifi firmware version: e12a754
+I (1048) wifi:wifi certification version: v7.0
+I (1048) wifi:config NVS flash: enabled
+I (1048) wifi:config nano formatting: disabled
+I (1058) wifi:Init data frame dynamic rx buffer num: 32
+I (1058) wifi:Init static rx mgmt buffer num: 5
+I (1068) wifi:Init management short buffer num: 32
+I (1068) wifi:Init dynamic tx buffer num: 32
+I (1078) wifi:Init static tx FG buffer num: 2
+I (1078) wifi:Init static rx buffer size: 1600
+I (1078) wifi:Init static rx buffer num: 10
+I (1088) wifi:Init dynamic rx buffer num: 32
+I (1088) wifi_init: rx ba win: 6
+I (1098) wifi_init: accept mbox: 6
+I (1098) wifi_init: tcpip mbox: 32
+I (1098) wifi_init: udp mbox: 6
+I (1098) wifi_init: tcp mbox: 6
+I (1108) wifi_init: tcp tx win: 5760
+I (1108) wifi_init: tcp rx win: 5760
+I (1108) wifi_init: tcp mss: 1440
+I (1118) wifi_init: WiFi IRAM OP enabled
+I (1118) wifi_init: WiFi RX IRAM OP enabled
+I (1128) phy_init: phy_version 712,87e8c20e,Apr 13 2026,18:51:10
+I (1138) xl9555: XL9555 init done.
+I (1168) wifi:mode : softAP (44:bd:8d:f8:68:6d)
+I (1178) wifi:Total power save buffer number: 16
+I (1178) wifi:Init max length of beacon: 752/752
+I (1178) wifi:Init max length of beacon: 752/752
+I (1178) spooder_net: Wi-Fi AP 'Spooder' ready at 192.168.4.1
+I (1178) esp_netif_lwip: DHCP server started on interface WIFI_AP_DEF with IP: 192.168.4.1
+I (1188) spooder_net: Chica TCP control listening on 192.168.4.1:18711
+I (1198) spooder_web: Dashboard ready at http://192.168.4.1/
+I (1198) spooder: Waiting for Servo 2040; torque defaults OFF
+I (1348) lcd_st7789: LCD initialized with correct parameters.
+I (1348) ft6206: I2C1 bus not initialized, initializing...
+I (1438) spooder: USB device VID=0x2E8A PID=0x000A
+I (1438) spooder: Servo 2040 CDC interface opened
+I (1468) ft6206: Found FT62xx chip, ID: 0x11
+I (1468) spooder_display: Portrait Android-style display initialized; touch=ESP_OK
+W (2248) wifi:no need to send deauth when softap is sending deauth
+I (3028) spooder: HOST=ready USB=seen V=0.78|I=0.00|SERVO=1|TORQUE=0|WALK=0|FAULT=0|MSG=Servo 2040 connected; torque remains disabled
+I (5028) spooder: HOST=ready USB=seen V=0.67|I=0.00|SERVO=1|TORQUE=0|WALK=0|FAULT=0|MSG=Servo 2040 connected; torque remains disabled
+I (7028) spooder: HOST=ready USB=seen V=0.58|I=0.00|SERVO=1|TORQUE=0|WALK=0|FAULT=0|MSG=Servo 2040 connected; torque remains disabled
+I (9028) spooder: HOST=ready USB=seen V=0.50|I=0.00|SERVO=1|TORQUE=0|WALK=0|FAULT=0|MSG=Servo 2040 connected; torque remains disabled
+I (11028) spooder: HOST=ready USB=seen V=0.43|I=0.00|SERVO=1|TORQUE=0|WALK=0|FAULT=0|MSG=Servo 2040 connected; torque remains disabled
+I (13028) spooder: HOST=ready USB=seen V=0.38|I=0.00|SERVO=1|TORQUE=0|WALK=0|FAULT=0|MSG=Servo 2040 connected; torque remains disabled
+I (15028) spooder: HOST=ready USB=seen V=0.33|I=0.00|SERVO=1|TORQUE=0|WALK=0|FAULT=0|MSG=Servo 2040 connected; torque remains disabled
+I (17028) spooder: HOST=ready USB=seen V=0.28|I=0.00|SERVO=1|TORQUE=0|WALK=0|FAULT=0|MSG=Servo 2040 connected; torque remains disabled
+I (19028) spooder: HOST=ready USB=seen V=0.25|I=0.00|SERVO=1|TORQUE=0|WALK=0|FAULT=0|MSG=Servo 2040 connected; torque remains disabled
+I (21028) spooder: HOST=ready USB=seen V=0.22|I=0.00|SERVO=1|TORQUE=0|WALK=0|FAULT=0|MSG=Servo 2040 connected; torque remains disabled
+I (23028) spooder: HOST=ready USB=seen V=0.20|I=0.00|SERVO=1|TORQUE=0|WALK=0|FAULT=0|MSG=Servo 2040 connected; torque remains disabled
+I (25028) spooder: HOST=ready USB=seen V=0.17|I=0.00|SERVO=1|TORQUE=0|WALK=0|FAULT=0|MSG=Servo 2040 connected; torque remains disabled
+I (27028) spooder: HOST=ready USB=seen V=0.15|I=0.00|SERVO=1|TORQUE=0|WALK=0|FAULT=0|MSG=Servo 2040 connected; torque remains disabled
+I (29028) spooder: HOST=ready USB=seen V=0.14|I=0.00|SERVO=1|TORQUE=0|WALK=0|FAULT=0|MSG=Servo 2040 connected; torque remains disabled
+I (31028) spooder: HOST=ready USB=seen V=0.13|I=0.00|SERVO=1|TORQUE=0|WALK=0|FAULT=0|MSG=Servo 2040 connected; torque remains disabled
+I (33028) spooder: HOST=ready USB=seen V=0.12|I=0.00|SERVO=1|TORQUE=0|WALK=0|FAULT=0|MSG=Servo 2040 connected; torque remains disabled
+I (35028) spooder: HOST=ready USB=seen V=0.11|I=0.00|SERVO=1|TORQUE=0|WALK=0|FAULT=0|MSG=Servo 2040 connected; torque remains disabled
+I (37028) spooder: HOST=ready USB=seen V=0.10|I=0.00|SERVO=1|TORQUE=0|WALK=0|FAULT=0|MSG=Servo 2040 connected; torque remains disabled

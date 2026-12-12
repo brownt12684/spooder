@@ -1,0 +1,25 @@
+# PlatformIO / ESP-IDF build outputs
+.pio/
+build/
+
+# Pico SDK build dirs (servo2040-safety)
+build-safe/
+build-safe-msvc/
+build-safe-ninja/
+
+# Python
+__pycache__/
+*.pyc
+
+# Editors / OS
+.idea/
+.vscode/
+.DS_Store
+.claude/
+
+# Local scratch and vendor bundle (kept out of git, see README)
+tmp/
+reference/
+
+# Scratch (comparison notes, moved inner git)
+.repotmp/
