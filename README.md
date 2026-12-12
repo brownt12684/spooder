@@ -19,7 +19,7 @@ Replace the Google Pixel with the Hiwonder ESP32-S3 Large Development Board whil
 
 | Path | What it is |
 | :--- | :--------- |
-| `STL/`, `STEP/`, `Metal Horn/`, `Chipo/`, `Illustrations/` | Mechanical baseline from MakeYourPet, including my revised femur/crossbar versions under `Metal Horn/STEP/3 Pt Femur/` |
+| `STL/`, `STEP/`, `Metal Horn/`, `Chipo/`, `Illustrations/` | Mechanical baseline from MakeYourPet, including my revised femur/crossbar versions under `Metal Horn/STEP/3 Pt Femur/` |I have a much improved 2 part femur that uses the same pins for the feet sensors. The current revision in the rep also works well. 
 | `chica-config-2040.txt`, `chica-config-pololu.txt` | Board geometry and servo calibration for the two controller families |
 | `firmware/hiwonder-usb-host/` | ESP32-S3 firmware (ESP-IDF / PlatformIO): USB host, Chica gait core, TCP control, Wi-Fi station config with persistence, LCD status, web dashboard, Servo 2040 UF2 updater |
 | `firmware/servo2040-safety/` | Servo 2040 firmware (Pico SDK), based on [EddieCarrera/chica-servo2040-simpleDriver](https://github.com/EddieCarrera/chica-servo2040-simpleDriver) at `b839190`, plus safety changes: boot-off outputs, comms watchdog, relay settling, sequential PWM enable (see [SAFETY_CHANGES.md](firmware/servo2040-safety/SAFETY_CHANGES.md)) |
